@@ -1,7 +1,7 @@
 {
-  "name": "젤리 몰 — 핍의 젤리 광산",
-  "short_name": "젤리 몰",
-  "description": "두더지 핍과 젤리 몬스터의 광산 퍼즐 · 50 레벨",
+  "name": "핍의 젤리광산",
+  "short_name": "핍의 젤리광산",
+  "description": "두더지 핍과 젤리 몬스터의 광산 퍼즐 · 200판",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
